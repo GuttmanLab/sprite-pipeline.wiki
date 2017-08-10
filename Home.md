@@ -6,6 +6,8 @@ This repository contains all code for the Guttman Lab SPRITE pipeline.
 
 Simply clone this repository. The Java code has been packaged as a JAR file which seems to run without problem on Mac and Linux systems. The Python scripts can also be run as-is.
 
+### Java requirements
+
 If you need to create a new JAR file rather than use the provided one, you'll need
 
 * Java 8
@@ -13,6 +15,8 @@ If you need to create a new JAR file rather than use the provided one, you'll ne
 * our lab's [bio](https://github.com/GuttmanLab/bio/wiki/) library.
 
 The bio library also uses the [htsjdk](https://samtools.github.io/htsjdk/) library for parsing BAM files. This workflow doesn't parse BAM files with Java/bio, but your IDE may display a lot of ugly warnings if htsjdk isn't on your build path.
+
+### Python requirements
 
 The Python scripts require
 
