@@ -14,6 +14,8 @@ The steps of this pipeline are listed to the right. In short, they are
 
 Simply clone this repository. The Java code has been packaged as a JAR file which seems to run without problem on Mac and Linux systems. The Python scripts can also be run as-is.
 
+All of the code for step one is in the /java subdirectory. All of the code for steps three, four, and five is in the /python subdirectory.
+
 ### Java requirements
 
 If you need to create a new JAR file rather than use the provided one, you'll need
