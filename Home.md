@@ -2,6 +2,14 @@
 
 This repository contains all code for the Guttman Lab SPRITE pipeline.
 
+The steps of this pipeline are listed to the right. In short, they are
+
+1 Identify barcodes in your sequenced reads.
+2 Align these reads to your genome of interest.
+3 Discard alignments that don't meet certain criteria.
+4 Group alignments into clusters.
+5 Create heatmaps from clusters.
+
 ## Installation
 
 Simply clone this repository. The Java code has been packaged as a JAR file which seems to run without problem on Mac and Linux systems. The Python scripts can also be run as-is.
